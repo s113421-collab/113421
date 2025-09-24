@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鍵盤大混亂 (Keyboard Chaos)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>鍵盤大混亂</h1>
+        <p id="instructions">點擊「開始」按鈕進行挑戰</p>
+        
+        <div id="challenge-display" class="hidden">
+            <div class="key-instruction">
+                <span>指令：按下</span>
+                <div id="target-key" class="key-display"></div>
+            </div>
+            <div class="key-instruction">
+                <span>實際按鍵：</span>
+                <div id="real-key" class="key-display"></div>
+            </div>
+        </div>
+
+        <div id="timer-container" class="hidden">
+            <div id="timer-bar"></div>
+        </div>
+
+        <div id="score-display">分數：0</div>
+
+        <button id="start-button">開始遊戲</button>
+        
+        <div id="game-over-screen" class="hidden">
+            <h2>遊戲結束！</h2>
+            <p>你的最終分數是：<span id="final-score"></span></p>
+            <button id="restart-button">再玩一次</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
